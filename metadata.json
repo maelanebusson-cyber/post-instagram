@@ -1,0 +1,6 @@
+{
+  "name": "Émerys Studio — Reels Tableau Blanc",
+  "description": "Studio de création de Reels Instagram sur fond blanc illustré à la main avec voix originale, logo Émerys Conseil et génération vidéo IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
